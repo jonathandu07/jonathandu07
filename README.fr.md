@@ -40,9 +40,46 @@ print(f"{curve[60]:.2f} mm")  # 36.53 mm
 
 ## Sélection publique
 
-Les données publiques apparaîtront après une actualisation réussie.
+**6** dépôts · **0** ★ · **0** commits · **0** jours consécutifs jusqu’à aujourd’hui · 2026-12-20 UTC
 
-[sterling_CAO](https://github.com/jonathandu07/sterling_CAO) · [FormationVideo_Django](https://github.com/jonathandu07/FormationVideo_Django) · [learn-latin](https://github.com/jonathandu07/learn-latin) · [Socket---Thread](https://github.com/jonathandu07/Socket---Thread) · [Vulcain](https://github.com/jonathandu07/Vulcain) · [Scraping-Formation](https://github.com/jonathandu07/Scraping-Formation)
+Tous auteurs · branches par défaut · 365 derniers jours
+
+![365 days](docs/activity.svg)
+
+**30 derniers jours et 30 précédents** · 0 / 0 commits
+
+**Lignes par langage** · PHP 4,538 · Python 4,097 · SCSS 2,126 · HTML 469 · JavaScript 342 · CSS 291
+
+**Détection dans les dépendances** · bootstrap, symfony
+
+| Dépôt | ★ | Forks | Dernier envoi | Version | CI¹ | Licence |
+|---|---:|---:|---|---|---|---|
+| [sterling_CAO](https://github.com/jonathandu07/sterling_CAO)  | 0 | 0 | 2025-08-18 | — | — | — |
+| [FormationVideo_Django](https://github.com/jonathandu07/FormationVideo_Django)  | 0 | 0 | 2024-05-22 | — | — | — |
+| [learn-latin](https://github.com/jonathandu07/learn-latin)  | 0 | 0 | 2022-11-28 | — | — | — |
+| [Socket---Thread](https://github.com/jonathandu07/Socket---Thread)  | 0 | 0 | 2023-02-11 | — | — | — |
+| [Vulcain](https://github.com/jonathandu07/Vulcain)  | 0 | 0 | 2022-11-09 | — | — | — |
+| [Scraping-Formation](https://github.com/jonathandu07/Scraping-Formation)  | 0 | 0 | 2024-10-16 | — | — | — |
+
+¹ Dernier workflow, tout type confondu. 📦 Archive.
+
+Répartition par lignes comptées, commentaires et lignes vides compris.
+
+PHP 38.3% · Python 34.5% · SCSS 17.9% · HTML 4.0% · JavaScript 2.9% · CSS 2.5%
+
+<details>
+<summary>Activité par langage · fichiers modifiés</summary>
+
+| Langage | Dépôts | Début | Dernier | 0–29 d | 30–59 d | Δ |
+|---|---:|---|---|---:|---:|---:|
+| CSS | 3 | 2022-09-12 | 2024-10-14 | 0 | 0 | +0 |
+| HTML | 1 | 2024-10-09 | 2024-10-16 | 0 | 0 | +0 |
+| JavaScript | 2 | 2022-09-12 | 2024-10-14 | 0 | 0 | +0 |
+| PHP | 2 | 2022-09-10 | 2022-11-28 | 0 | 0 | +0 |
+| Python | 2 | 2023-02-11 | 2025-08-18 | 0 | 0 | +0 |
+| SCSS | 2 | 2022-09-20 | 2024-10-14 | 0 | 0 | +0 |
+
+</details>
 
 ## Compétences et outils
 

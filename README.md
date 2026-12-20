@@ -5,7 +5,7 @@
   <img src="docs/light.svg" width="100%" alt="Jonathan · Python / CAD / Web · 2027">
 </picture>
 
-<p align="center"><img src="./Jonathan-AMDG-BFW.png" width="72" alt="AMDG"></p>
+<p align="center"><img src="./Jonathan%20-%20%20AMDG%20-%20BWF.png" width="72" alt="AMDG"></p>
 
 <h3 align="center">Full-stack developer · Mechanical designer · Instructor</h3>
 <p align="center"><a href="https://jonathan-nac.fr/">Website</a>　·　<a href="https://jonathandu07.github.io/jonathandu07/?lang=en">Interactive lab</a>　·　<a href="https://github.com/jonathandu07?tab=repositories">GitHub</a></p>
@@ -40,9 +40,46 @@ print(f"{curve[60]:.2f} mm")  # 36.53 mm
 
 ## Public selection
 
-Public data will appear after a successful refresh.
+**6** repositories · **0** ★ · **0** commits · **0** consecutive days through today · 2026-12-20 UTC
 
-[sterling_CAO](https://github.com/jonathandu07/sterling_CAO) · [FormationVideo_Django](https://github.com/jonathandu07/FormationVideo_Django) · [learn-latin](https://github.com/jonathandu07/learn-latin) · [Socket---Thread](https://github.com/jonathandu07/Socket---Thread) · [Vulcain](https://github.com/jonathandu07/Vulcain) · [Scraping-Formation](https://github.com/jonathandu07/Scraping-Formation)
+All authors · default branches · rolling 365 days
+
+![365 days](docs/activity.svg)
+
+**Last 30 days vs previous 30** · 0 / 0 commits
+
+**Lines by language** · PHP 4,538 · Python 4,097 · SCSS 2,126 · HTML 469 · JavaScript 342 · CSS 291
+
+**Manifest matches** · bootstrap, symfony
+
+| Repository | ★ | Forks | Last push | Release | CI¹ | License |
+|---|---:|---:|---|---|---|---|
+| [sterling_CAO](https://github.com/jonathandu07/sterling_CAO)  | 0 | 0 | 2025-08-18 | — | — | — |
+| [FormationVideo_Django](https://github.com/jonathandu07/FormationVideo_Django)  | 0 | 0 | 2024-05-22 | — | — | — |
+| [learn-latin](https://github.com/jonathandu07/learn-latin)  | 0 | 0 | 2022-11-28 | — | — | — |
+| [Socket---Thread](https://github.com/jonathandu07/Socket---Thread)  | 0 | 0 | 2023-02-11 | — | — | — |
+| [Vulcain](https://github.com/jonathandu07/Vulcain)  | 0 | 0 | 2022-11-09 | — | — | — |
+| [Scraping-Formation](https://github.com/jonathandu07/Scraping-Formation)  | 0 | 0 | 2024-10-16 | — | — | — |
+
+¹ Latest workflow, any type. 📦 Archived.
+
+Language share by counted lines, including comments and blank lines.
+
+PHP 38.3% · Python 34.5% · SCSS 17.9% · HTML 4.0% · JavaScript 2.9% · CSS 2.5%
+
+<details>
+<summary>Language activity · file changes</summary>
+
+| Language | Repositories | First | Latest | 0–29 d | 30–59 d | Δ |
+|---|---:|---|---|---:|---:|---:|
+| CSS | 3 | 2022-09-12 | 2024-10-14 | 0 | 0 | +0 |
+| HTML | 1 | 2024-10-09 | 2024-10-16 | 0 | 0 | +0 |
+| JavaScript | 2 | 2022-09-12 | 2024-10-14 | 0 | 0 | +0 |
+| PHP | 2 | 2022-09-10 | 2022-11-28 | 0 | 0 | +0 |
+| Python | 2 | 2023-02-11 | 2025-08-18 | 0 | 0 | +0 |
+| SCSS | 2 | 2022-09-20 | 2024-10-14 | 0 | 0 | +0 |
+
+</details>
 
 ## Skills & tools
 
