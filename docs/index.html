@@ -1,0 +1,15 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jonathan · Atelier 2027</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:24px;max-width:1180px;background:#081426;color:#f1f5fa;font:16px/1.5 system-ui}header,nav,.line{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between}a{color:#8de5d7;text-decoration:none}h1{font:clamp(36px,6vw,72px)/1.1 Georgia;margin:34px 0 12px}h2{font:32px Georgia}small,output,code{font:15px/1.6 monospace;color:#ffd17f}button,select{cursor:pointer;background:#142945;border:1px solid #31506d;border-radius:8px;color:inherit;padding:10px 14px;font:inherit}button:hover,button.active{background:#ffcf77;color:#081426}nav{margin:24px 0 14px}main{display:grid;grid-template-columns:2.4fr 1fr;border:1px solid #294865;border-radius:16px;overflow:hidden}article{min-width:0;background:linear-gradient(#1b355255 1px,transparent 1px),linear-gradient(90deg,#1b355255 1px,transparent 1px);background-size:24px 24px;align-content:center}svg{display:block;width:100%;touch-action:pan-y}aside,section{padding:24px;background:#10243e}label{display:block;margin:12px 0}input{width:100%;accent-color:#7fdacc}output{display:block;font-size:18px;margin:18px 0}textarea,pre{width:100%;font:16px/1.55 monospace;color:#aff2e4;background:#071528;padding:16px;border:0;white-space:pre-wrap;overflow-wrap:anywhere}section{border-radius:16px;margin:16px 0}#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px}#list section{margin:0}p{color:#bfd0e1}footer{margin:40px 0}#charts{overflow:auto}#charts svg{min-width:580px}a:hover{text-decoration:underline}@media(max-width:750px){main{grid-template-columns:1fr}body{padding:14px}button{font-size:14px;padding:8px}article{min-height:180px}}
+</style>
+<header><a href="https://github.com/jonathandu07">← GitHub　 /　 Jonathan</a><small>AMDG　 ·　 2027</small><select aria-label="Language" id="lang"><option>FR</option><option>EN</option><option>ES</option></select></header>
+<h1 id="title"></h1><p id="intro"></p><nav id="tabs"></nav>
+<main><article id="scene"></article><aside><small id="number"></small><div id="inputs"></div><output id="result"></output><div class="line"><button id="play">▶</button><button id="save">↓ SVG</button></div><p id="note"></p></aside></main>
+<section id="py" hidden><textarea rows="8" spellcheck="false" aria-label="Python" id="code">from math import sin, cos, radians, sqrt
+r, L = 60, 210
+for deg in range(0, 181, 30):
+    a = radians(deg)
+    x = r + L - r*cos(a) - sqrt(L**2 - (r*sin(a))**2)
+    print(deg, round(x, 2), "mm")</textarea><button id="run">▶ Python</button><pre id="log"></pre></section>
+<h2 id="portfolio"></h2><div id="charts"></div><div id="list"></div><footer><a href="https://jonathan-nac.fr/">jonathan-nac.fr ↗</a></footer>
+<script src="data.js"></script><script src="lab.js"></script></html>
