@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./Jonathan- AMDG-BFW" alt="Jonathan · AMDG" width="109">
+  <img src="./Jonathan-AMDG-BFW.png" alt="Jonathan · AMDG" width="109">
 </p>
 
 <h1 align="center">Hello, I’m Jonathan 👋</h1>
