@@ -40,7 +40,7 @@ print(f"{curve[60]:.2f} mm")  # 36.53 mm
 
 ## Selección pública
 
-**6** repositorios · **0** ★ · **0** commits · **0** días consecutivos hasta hoy · 2026-12-20 UTC
+**6** repositorios · **0** ★ · **0** commits · **0** días consecutivos hasta hoy · 2026-12-21 UTC
 
 Todos los autores · ramas predeterminadas · últimos 365 días
 
@@ -165,7 +165,7 @@ Ejecuto modelos locales con Ollama y LM Studio, automatizo tareas con Python y P
 - **03** · Avanzado — Python, scraping, machine learning, deep learning, fine-tuning, Docker, Bash, PowerShell, VS Code, Nginx.
 - **04** · SOLIDWORKS — Piezas, conjuntos, planos, simulación, renderizado y gestión de proyectos.
 
-> **Python** · Convierte grados con math.radians antes de llamar a sin.
+> **Python** · Compara medidas con math.isclose y una tolerancia explícita.
 
 <details>
 <summary>Ejercicio semanal · Calcula la carrera para un radio de manivela de 35 mm</summary>
