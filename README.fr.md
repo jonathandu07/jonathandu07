@@ -5,10 +5,10 @@
   <img src="docs/light.svg" width="100%" alt="Jonathan · Python / CAD / Web · 2027">
 </picture>
 
-<p align="center"><img src="./Jonathan%20-%20%20AMDG%20-%20BWF.png" width="72" alt="AMDG"></p>
+<p align="center"><img src="./Jonathan-AMDG-RS.png.png" width="72" alt="AMDG"></p>
 
 <h3 align="center">Développeur full-stack · Dessinateur industriel · Formateur</h3>
-<p align="center"><a href="https://jonathan-nac.fr/">Site personnel</a>　·　<a href="https://jonathandu07.github.io/jonathandu07/?lang=fr">Atelier interactif</a>　·　<a href="https://github.com/jonathandu07?tab=repositories">GitHub</a></p>
+<p align="center"><a href="https://jonathan-amdg.fr/">Site personnel</a>　·　<a href="https://jonathandu07.github.io/jonathandu07/?lang=fr">Atelier interactif</a>　·　<a href="https://github.com/jonathandu07?tab=repositories">GitHub</a></p>
 
 Du dessin industriel au développement web, mon fil conducteur est la conception. Je calcule avec Python, je modélise les pièces et les assemblages avec SOLIDWORKS et je développe des applications avec Django et Vue.
 
