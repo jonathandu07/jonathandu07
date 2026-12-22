@@ -5,10 +5,10 @@
   <img src="docs/light.svg" width="100%" alt="Jonathan · Python / CAD / Web · 2027">
 </picture>
 
-<p align="center"><img src="./Jonathan-AMDG-RS.png.png" width="72" alt="AMDG"></p>
+<p align="center"><img src="./Jonathan%20-%20%20AMDG%20-%20BWF.png" width="72" alt="AMDG"></p>
 
 <h3 align="center">Développeur full-stack · Dessinateur industriel · Formateur</h3>
-<p align="center"><a href="https://jonathan-amdg.fr/">Site personnel</a>　·　<a href="https://jonathandu07.github.io/jonathandu07/?lang=fr">Atelier interactif</a>　·　<a href="https://github.com/jonathandu07?tab=repositories">GitHub</a></p>
+<p align="center"><a href="https://jonathan-nac.fr/">Site personnel</a>　·　<a href="https://jonathandu07.github.io/jonathandu07/?lang=fr">Atelier interactif</a>　·　<a href="https://github.com/jonathandu07?tab=repositories">GitHub</a></p>
 
 Du dessin industriel au développement web, mon fil conducteur est la conception. Je calcule avec Python, je modélise les pièces et les assemblages avec SOLIDWORKS et je développe des applications avec Django et Vue.
 
@@ -40,7 +40,7 @@ print(f"{curve[60]:.2f} mm")  # 36.53 mm
 
 ## Sélection publique
 
-**6** dépôts · **0** ★ · **0** commits · **0** jours consécutifs jusqu’à aujourd’hui · 2026-12-21 UTC
+**6** dépôts · **0** ★ · **0** commits · **0** jours consécutifs jusqu’à aujourd’hui · 2026-12-22 UTC
 
 Tous auteurs · branches par défaut · 365 derniers jours
 
@@ -165,7 +165,7 @@ Je fais tourner des modèles locaux avec Ollama et LM Studio, automatise des tâ
 - **03** · Approfondissement — Python, scraping, machine learning, deep learning, fine-tuning, Docker, Bash, PowerShell, VS Code, Nginx.
 - **04** · SOLIDWORKS — Pièces, assemblages, mise en plan, simulation, rendu et gestion de projet.
 
-> **Python** · Comparez les mesures avec math.isclose et une tolérance explicite.
+> **Python** · Avec Python 3.10+, zip(strict=True) signale les listes de longueurs différentes.
 
 <details>
 <summary>Exercice de la semaine · Trouver la course pour un rayon de manivelle de 35 mm</summary>

@@ -5,10 +5,10 @@
   <img src="docs/light.svg" width="100%" alt="Jonathan · Python / CAD / Web · 2027">
 </picture>
 
-<p align="center"><img src="./Jonathan-AMDG-RS.png" width="72" alt="AMDG"></p>
+<p align="center"><img src="./Jonathan%20-%20%20AMDG%20-%20BWF.png" width="72" alt="AMDG"></p>
 
 <h3 align="center">Desarrollador full-stack · Diseñador mecánico · Formador</h3>
-<p align="center"><a href="https://jonathan-amdg.fr/">Sitio web</a>　·　<a href="https://jonathandu07.github.io/jonathandu07/?lang=es">Taller interactivo</a>　·　<a href="https://github.com/jonathandu07?tab=repositories">GitHub</a></p>
+<p align="center"><a href="https://jonathan-nac.fr/">Sitio web</a>　·　<a href="https://jonathandu07.github.io/jonathandu07/?lang=es">Taller interactivo</a>　·　<a href="https://github.com/jonathandu07?tab=repositories">GitHub</a></p>
 
 Me formé en dibujo industrial y diseño de productos antes de dedicarme al desarrollo web. Utilizo Python para los cálculos, SOLIDWORKS para las piezas y los conjuntos, y Django y Vue para las aplicaciones web.
 
@@ -40,7 +40,7 @@ print(f"{curve[60]:.2f} mm")  # 36.53 mm
 
 ## Selección pública
 
-**6** repositorios · **0** ★ · **0** commits · **0** días consecutivos hasta hoy · 2026-12-21 UTC
+**6** repositorios · **0** ★ · **0** commits · **0** días consecutivos hasta hoy · 2026-12-22 UTC
 
 Todos los autores · ramas predeterminadas · últimos 365 días
 
@@ -165,7 +165,7 @@ Ejecuto modelos locales con Ollama y LM Studio, automatizo tareas con Python y P
 - **03** · Avanzado — Python, scraping, machine learning, deep learning, fine-tuning, Docker, Bash, PowerShell, VS Code, Nginx.
 - **04** · SOLIDWORKS — Piezas, conjuntos, planos, simulación, renderizado y gestión de proyectos.
 
-> **Python** · Compara medidas con math.isclose y una tolerancia explícita.
+> **Python** · En Python 3.10+, zip(strict=True) detecta listas de distinta longitud.
 
 <details>
 <summary>Ejercicio semanal · Calcula la carrera para un radio de manivela de 35 mm</summary>

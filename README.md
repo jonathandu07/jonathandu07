@@ -5,10 +5,10 @@
   <img src="docs/light.svg" width="100%" alt="Jonathan · Python / CAD / Web · 2027">
 </picture>
 
-<p align="center"><img src="./Jonathan-AMDG-RS.png" width="72" alt="AMDG"></p>
+<p align="center"><img src="./Jonathan%20-%20%20AMDG%20-%20BWF.png" width="72" alt="AMDG"></p>
 
 <h3 align="center">Full-stack developer · Mechanical designer · Instructor</h3>
-<p align="center"><a href="https://jonathan-amdg.fr/">Website</a>　·　<a href="https://jonathandu07.github.io/jonathandu07/?lang=en">Interactive lab</a>　·　<a href="https://github.com/jonathandu07?tab=repositories">GitHub</a></p>
+<p align="center"><a href="https://jonathan-nac.fr/">Website</a>　·　<a href="https://jonathandu07.github.io/jonathandu07/?lang=en">Interactive lab</a>　·　<a href="https://github.com/jonathandu07?tab=repositories">GitHub</a></p>
 
 I trained in industrial drafting and product design before moving into web development. I use Python for calculations, SOLIDWORKS for parts and assemblies, and Django and Vue for web applications.
 
@@ -40,7 +40,7 @@ print(f"{curve[60]:.2f} mm")  # 36.53 mm
 
 ## Public selection
 
-**6** repositories · **0** ★ · **0** commits · **0** consecutive days through today · 2026-12-21 UTC
+**6** repositories · **0** ★ · **0** commits · **0** consecutive days through today · 2026-12-22 UTC
 
 All authors · default branches · rolling 365 days
 
@@ -165,7 +165,7 @@ I run local models with Ollama and LM Studio, automate tasks with Python and Pow
 - **03** · Advanced — Python, scraping, machine learning, deep learning, fine-tuning, Docker, Bash, PowerShell, VS Code, Nginx.
 - **04** · SOLIDWORKS — Parts, assemblies, drawings, simulation, rendering and project management.
 
-> **Python** · Compare rounded measurements with math.isclose and an explicit tolerance.
+> **Python** · Use zip(strict=True) to catch mismatched lists in Python 3.10+.
 
 <details>
 <summary>Weekly exercise · Find the stroke for a crank radius of 35 mm</summary>
