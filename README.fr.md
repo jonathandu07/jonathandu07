@@ -40,7 +40,7 @@ print(f"{curve[60]:.2f} mm")  # 36.53 mm
 
 ## Sélection publique
 
-**6** dépôts · **0** ★ · **0** commits · **0** jours consécutifs jusqu’à aujourd’hui · 2026-12-24 UTC
+**6** dépôts · **0** ★ · **0** commits · **0** jours consécutifs jusqu’à aujourd’hui · 2026-12-25 UTC
 
 Tous auteurs · branches par défaut · 365 derniers jours
 
@@ -165,7 +165,7 @@ Je fais tourner des modèles locaux avec Ollama et LM Studio, automatise des tâ
 - **03** · Approfondissement — Python, scraping, machine learning, deep learning, fine-tuning, Docker, Bash, PowerShell, VS Code, Nginx.
 - **04** · SOLIDWORKS — Pièces, assemblages, mise en plan, simulation, rendu et gestion de projet.
 
-> **Python** · Convertissez les degrés avec math.radians avant d’appeler sin.
+> **Python** · Comparez les mesures avec math.isclose et une tolérance explicite.
 
 <details>
 <summary>Exercice de la semaine · Trouver la course pour un rayon de manivelle de 35 mm</summary>
