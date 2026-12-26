@@ -40,7 +40,7 @@ print(f"{curve[60]:.2f} mm")  # 36.53 mm
 
 ## Public selection
 
-**6** repositories · **0** ★ · **0** commits · **0** consecutive days through today · 2026-12-25 UTC
+**6** repositories · **0** ★ · **0** commits · **0** consecutive days through today · 2026-12-26 UTC
 
 All authors · default branches · rolling 365 days
 
@@ -165,7 +165,7 @@ I run local models with Ollama and LM Studio, automate tasks with Python and Pow
 - **03** · Advanced — Python, scraping, machine learning, deep learning, fine-tuning, Docker, Bash, PowerShell, VS Code, Nginx.
 - **04** · SOLIDWORKS — Parts, assemblies, drawings, simulation, rendering and project management.
 
-> **Python** · Compare rounded measurements with math.isclose and an explicit tolerance.
+> **Python** · Use zip(strict=True) to catch mismatched lists in Python 3.10+.
 
 <details>
 <summary>Weekly exercise · Find the stroke for a crank radius of 35 mm</summary>
